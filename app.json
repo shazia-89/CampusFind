@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "CampusFind",
+    "slug": "campusfind",
+    "scheme": "campusfind",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "kz.almau.campusfind",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "CampusFind uses the camera to take a photo of a lost or found item.",
+        "NSPhotoLibraryUsageDescription": "CampusFind lets you attach a photo of a lost or found item."
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "kz.almau.campusfind",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#4A3AFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CampusFind lets you attach a photo of a lost or found item.",
+          "cameraPermission": "CampusFind uses the camera to take a photo of a lost or found item.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#4A3AFF"
+        }
+      ]
+    ]
+  }
+}
